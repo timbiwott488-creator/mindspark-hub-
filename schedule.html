@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Schedule - MindSpark Hub Computer Training</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Slab:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-desktop"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">MindSpark</span>
+                    <span class="logo-subtitle">HUB</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="programs.html" class="nav-link"><i class="fas fa-laptop-code"></i> Programs</a></li>
+                <li><a href="schedule.html" class="nav-link active"><i class="fas fa-calendar-alt"></i> Schedule</a>
+                </li>
+                <li><a href="resources.html" class="nav-link"><i class="fas fa-book-open"></i> Resources</a></li>
+                <li><a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+
+            <a href="register.html" class="cta-button">Register Now</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Training Schedule & Calendar</h1>
+            <p>Find the perfect time for your computer packages and IT skills training</p>
+        </div>
+    </header>
+
+    <!-- Schedule Filters -->
+    <section class="schedule-filters">
+        <div class="container">
+            <div class="filter-options">
+                <div class="filter-group">
+                    <label for="programFilter">Filter by Program:</label>
+                    <select id="programFilter">
+                        <option value="all">All Programs</option>
+                        <option value="office">Office Packages</option>
+                        <option value="video">Video Editing</option>
+                        <option value="security">Cybersecurity</option>
+                        <option value="hacking">Ethical Hacking</option>
+                        <option value="graphic">Graphic Design</option>
+                        <option value="database">Database Management</option>
+                        <option value="accounting">Accounting Software</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="levelFilter">Filter by Skill Level:</label>
+                    <select id="levelFilter">
+                        <option value="all">All Levels</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="dayFilter">Filter by Day:</label>
+                    <select id="dayFilter">
+                        <option value="all">All Days</option>
+                        <option value="monday">Monday</option>
+                        <option value="tuesday">Tuesday</option>
+                        <option value="wednesday">Wednesday</option>
+                        <option value="thursday">Thursday</option>
+                        <option value="friday">Friday</option>
+                        <option value="saturday">Saturday</option>
+                    </select>
+                </div>
+
+                <button class="btn btn-secondary" id="resetFilters">Reset Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weekly Schedule -->
+    <section class="weekly-schedule">
+        <div class="container">
+            <h2 class="section-title">Weekly <span class="highlight">Training Schedule</span></h2>
+
+            <div class="schedule-table-container">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Monday</th>
+                            <th>Tuesday</th>
+                            <th>Wednesday</th>
+                            <th>Thursday</th>
+                            <th>Friday</th>
+                            <th>Saturday</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Morning Sessions (Weekend) -->
+                        <tr class="time-slot">
+                            <td class="time-label">9:00 AM - 12:00 PM</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="session" data-program="office" data-level="beginner">
+                                <div class="session-content">
+                                    <h4>Microsoft Office Basics</h4>
+                                    <p><i class="fas fa-user-graduate"></i> Beginner Level</p>
+                                    <p><i class="fas fa-user-tie"></i> Dr. Sarah Johnson</p>
+                                    <p class="session-status available">Seats: 8 left</p>
+                                    <a href="register.html?program=office&day=saturday&time=9am"
+                                        class="session-register">Register</a>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <!-- Afternoon Sessions -->
+                        <tr class="time-slot">
+                            <td class="time-label">1:00 PM - 4:00 PM</td>
+                            <td class="session" data-program="video" data-level="beginner">
+                                <div class="session-content">
+                                    <h4>Video Editing Basics</h4>
+                                    <p><i class="fas fa-user-graduate"></i> Beginner</p>
+                                    <p><i class="fas fa-user-tie"></i> Priya Sharma</p>
+                                    <p class="session-status available">Seats: 6 left</p>
+                                    <a href="register.html?program=video&day=monday&time=1pm"
+                                        class="session-register">Register</a>
+                                </div>
+                            </td>
+                            <td class="session" data-program="graphic" data-level="intermediate">
+                                <div class="session-content">
+                                    <h4>Graphic Design (Photoshop)</h4>
+                                    <p><i class="fas fa-user-graduate"></i> Intermediate</p>
+                                    <p><i class="fas fa-user-tie"></i> Priya Sharma</p>
+                                    <p class="session-status limited">Seats: 2 left</p>
+                                    <a href="register.html?program=graphic&day=tuesday&time=1pm"
+                                        class="session-register">Register</a>
+                                </div>
+                            </td>
+                            <td class="session" data-program="office" data-level="intermediate">
+                                <div class="session-content">
+                                    <h4>Advanced Excel</h4>
+                                    <p><i class="fas fa-user-graduate"></i> Intermediate</p>
+                                    <p><i class="fas fa-user-tie"></i> Dr. Sarah Johnson</p>
+                                    <p class="session-status available">Seats: 5 left</p>
+                                    <a href="register.html?program=office&day=wednesday&time=1pm"
+                                        class="session-register">Register</a>
+                                </div>
+                            </td>
+                            <td class="session" data-program="database" data-level="advanced">
+                                <div class="session-content">
+                                    <h4>Database Management</h4>
+                                    <p><i class="fas fa-user-graduate"></i> Advanced</p>
+                                    <p><i class="fas fa-user-tie"></i> Michael Chen</p>
+                                    <p class="session-status available">Seats: 4 left</p>
+                                    <a href="register.html?program=database&day=thursday&time=1pm"
+                                        class="session-register">Register</a>
+                                </div>
+                            </td>
+                            <td class="session" data-program="accounting" data-level="intermediate">
+                                <div class="session-content">
+                                    <h4>Accounting Software</h4>
+                                    <p><i class="fas fa-user-graduate"></i> Intermediate</p>
+                                    <p><i class="fas fa-user-tie"></i> David Kimani</p>
+                                    <p class="session-status available">Seats: 7 left</p>
+                                    <a href="register.html?program=accounting&day=friday&time=1pm"
+                                        class="session-register">Register</a>
+                                </div>
+                            </td>
+                            <td class="session" data-program="graphic" data-level="beginner">
+                                <div class="session-content">
+                                    <h4>Graphic Design Basics</h4>
+                                    <p><i class="fas fa-user-graduate"></i> Beginner</p>
+                                    <p><i class="fas fa-user-tie"></i> Priya Sharma</p>
+                                    <p class="session-status available">Seats: 6 left</p>
+                                    <a href="register.html?program=graphic&day=saturday&time=1pm"
+                                        class="session-register">Register</a>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <!-- Evening Sessions (Working Professionals) -->
+                        <tr class="time-slot">
+                            <td class="time-label">6:00 PM - 9:00 PM</td>
+                            <td class="session" data-program="security" data-level="intermediate">
+                                <div class="session-content">
+                                    <h4>Cybersecurity Fundamentals</h4>
+                                    <p><i class="fas fa-user-graduate"></i> Intermediate</p>
+                                    <p><i class="fas fa-user-tie"></i> Security Team</p>
+                                    <p class="session-status limited">Seats: 3 left</p>
+                                    <a href="register.html?program=security&day=monday&time=6pm"
+                                        class="session-register">Register</a>
+                                </div>
+                            </td>
+                            <td class="session" data-program="office" data-level="advanced">
+                                <div class="session-content">
+                                    <h4>Office Suite Mastery</h4>
+                                    <p><i class="fas fa-user-graduate"></i> Advanced</p>
+                                    <p><i class="fas fa-user-tie"></i> Dr. Sarah Johnson</p>
+                                    <p class="session-status available">Seats: 5 left</p>
+                                    <a href="register.html?program=office&day=tuesday&time=6pm"
+                                        class="session-register">Register</a>
+                                </div>
+                            </td>
+                            <td class="session" data-program="video" data-level="advanced">
+                                <div class="session-content">
+                                    <h4>Advanced Video Editing</h4>
+                                    <p><i class="fas fa-user-graduate"></i> Advanced</p>
+                                    <p><i class="fas fa-user-tie"></i> Priya Sharma</p>
+                                    <p class="session-status limited">Seats: 2 left</p>
+                                    <a href="register.html?program=video&day=wednesday&time=6pm"
+                                        class="session-register">Register</a>
+                                </div>
+                            </td>
+                            <td class="session" data-program="hacking" data-level="advanced">
+                                <div class="session-content">
+                                    <h4>Ethical Hacking</h4>
+                                    <p><i class="fas fa-user-graduate"></i> Advanced</p>
+                                    <p><i class="fas fa-user-tie"></i> Security Team</p>
+                                    <p class="session-status full">Waitlist only</p>
+                                    <a href="register.html?program=hacking&day=thursday&time=6pm"
+                                        class="session-register">Join Waitlist</a>
+                                </div>
+                            </td>
+                            <td class="session" data-program="security" data-level="beginner">
+                                <div class="session-content">
+                                    <h4>Cybersecurity Basics</h4>
+                                    <p><i class="fas fa-user-graduate"></i> Beginner</p>
+                                    <p><i class="fas fa-user-tie"></i> Security Team</p>
+                                    <p class="session-status available">Seats: 8 left</p>
+                                    <a href="register.html?program=security&day=friday&time=6pm"
+                                        class="session-register">Register</a>
+                                </div>
+                            </td>
+                            <td class="empty"></td>
+                        </tr>
+
+                        <!-- Weekend Intensive -->
+                        <tr class="time-slot">
+                            <td class="time-label">10:00 AM - 4:00 PM</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="session" data-program="hacking" data-level="intermediate">
+                                <div class="session-content">
+                                    <h4>Penetration Testing Workshop</h4>
+                                    <p><i class="fas fa-user-graduate"></i> Intermediate</p>
+                                    <p><i class="fas fa-user-tie"></i> Security Team</p>
+                                    <p class="session-status limited">Seats: 1 left</p>
+                                    <a href="register.html?program=hacking&day=saturday&time=10am"
+                                        class="session-register">Register</a>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Legend -->
+    <section class="schedule-legend">
+        <div class="container">
+            <div class="legend-container">
+                <h3>Schedule Legend</h3>
+                <div class="legend-items">
+                    <div class="legend-item">
+                        <span class="status-dot available"></span>
+                        <span>Available (5+ seats)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="status-dot limited"></span>
+                        <span>Limited (1-4 seats)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="status-dot full"></span>
+                        <span>Full (Waitlist only)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="status-dot weekend"></span>
+                        <span>Weekend Intensive</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Terms -->
+    <section class="upcoming-terms">
+        <div class="container">
+            <h2 class="section-title">Upcoming <span class="highlight">Training Terms</span></h2>
+
+            <div class="term-cards">
+                <div class="term-card">
+                    <div class="term-header">
+                        <h3>Professional Development Term</h3>
+                        <span class="term-status open">Registration Open</span>
+                    </div>
+                    <div class="term-dates">
+                        <p><i class="far fa-calendar-alt"></i> January 6 - March 28, 2025</p>
+                        <p><i class="far fa-clock"></i> 12 weeks (Evening & Weekend)</p>
+                    </div>
+                    <p>Focus on office packages, graphic design, and video editing for career advancement.</p>
+                    <div class="term-highlights">
+                        <span><i class="fas fa-certificate"></i> MOS Certification Prep</span>
+                        <span><i class="fas fa-briefcase"></i> Career-focused Projects</span>
+                    </div>
+                    <a href="register.html?term=winter2025" class="btn btn-primary">Register Now</a>
+                </div>
+
+                <div class="term-card">
+                    <div class="term-header">
+                        <h3>Cybersecurity Bootcamp</h3>
+                        <span class="term-status upcoming">Starts April 7</span>
+                    </div>
+                    <div class="term-dates">
+                        <p><i class="far fa-calendar-alt"></i> April 7 - June 27, 2025</p>
+                        <p><i class="far fa-clock"></i> 12 weeks (Intensive)</p>
+                    </div>
+                    <p>Comprehensive cybersecurity training including ethical hacking and penetration testing.</p>
+                    <div class="term-highlights">
+                        <span><i class="fas fa-shield-alt"></i> CEH Preparation</span>
+                        <span><i class="fas fa-laptop-code"></i> Hands-on Labs</span>
+                    </div>
+                    <a href="register.html?term=cybersecurity" class="btn btn-outline">Reserve Spot</a>
+                </div>
+
+                <div class="term-card">
+                    <div class="term-header">
+                        <h3>Summer Accelerated Program</h3>
+                        <span class="term-status upcoming">Registration Opens May 1</span>
+                    </div>
+                    <div class="term-dates">
+                        <p><i class="far fa-calendar-alt"></i> July 14 - September 5, 2025</p>
+                        <p><i class="far fa-clock"></i> 8 weeks (Accelerated)</p>
+                    </div>
+                    <p>Fast-track training in multimedia, advanced office packages, and IT security fundamentals.</p>
+                    <div class="term-highlights">
+                        <span><i class="fas fa-video"></i> Video & Graphic Design</span>
+                        <span><i class="fas fa-database"></i> Advanced Applications</span>
+                    </div>
+                    <a href="#summer-info" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flexible Learning Options -->
+    <section class="learning-options">
+        <div class="container">
+            <h2 class="section-title">Flexible <span class="highlight">Learning Options</span></h2>
+            <div class="options-grid">
+                <div class="option-card">
+                    <div class="option-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Group Classes</h3>
+                    <p>Interactive classroom sessions with peer learning and networking opportunities.</p>
+                    <ul>
+                        <li>Small class sizes (max 10 students)</li>
+                        <li>Hands-on practical exercises</li>
+                        <li>Regular feedback and assessment</li>
+                    </ul>
+                </div>
+                <div class="option-card">
+                    <div class="option-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Corporate Training</h3>
+                    <p>Customized training programs for businesses and organizations.</p>
+                    <ul>
+                        <li>On-site or virtual training</li>
+                        <li>Custom curriculum development</li>
+                        <li>Group discounts available</li>
+                    </ul>
+                </div>
+                <div class="option-card">
+                    <div class="option-icon">
+                        <i class="fas fa-laptop-house"></i>
+                    </div>
+                    <h3>Self-Paced Online</h3>
+                    <p>Learn at your own pace with our comprehensive online learning platform.</p>
+                    <ul>
+                        <li>24/7 access to materials</li>
+                        <li>Video tutorials and exercises</li>
+                        <li>Instructor support available</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-desktop"></i>
+                        <span>MindSpark HUB</span>
+                    </div>
+                    <p>Comprehensive IT training in computer packages, multimedia, and cybersecurity for career advancement.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Training Schedule</h3>
+                    <ul>
+                        <li><a href="schedule.html#weekday">Weekday Evening Classes</a></li>
+                        <li><a href="schedule.html#weekend">Weekend Intensive</a></li>
+                        <li><a href="schedule.html#corporate">Corporate Training</a></li>
+                        <li><a href="schedule.html#online">Online Self-Paced</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Certifications</h3>
+                    <ul>
+                        <li><a href="certifications.html">Microsoft MOS</a></li>
+                        <li><a href="certifications.html">Adobe Certified</a></li>
+                        <li><a href="certifications.html">CEH Preparation</a></li>
+                        <li><a href="certifications.html">Security+ Training</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Tech Center, Digital City</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> training@mindsparkhub.edu</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8AM-8PM, Sat: 9AM-5PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 MindSpark Hub. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a
+                        href="terms.html">Terms of Service</a></p>
+                <p>University of Eldoret - COMP 316 Web Design Project</p>
+                <div class="training-badges">
+                    <span><i class="fas fa-award"></i> Certified Training Center</span>
+                    <span><i class="fas fa-user-shield"></i> Secure Learning Environment</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

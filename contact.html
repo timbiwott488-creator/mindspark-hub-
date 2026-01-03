@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register for Training - MindSpark Hub Computer Training</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Slab:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-desktop"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">MindSpark</span>
+                    <span class="logo-subtitle">HUB</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="programs.html" class="nav-link"><i class="fas fa-laptop-code"></i> Programs</a></li>
+                <li><a href="schedule.html" class="nav-link"><i class="fas fa-calendar-alt"></i> Schedule</a></li>
+                <li><a href="resources.html" class="nav-link"><i class="fas fa-book-open"></i> Resources</a></li>
+                <li><a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+
+            <a href="register.html" class="cta-button active">Register Now</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Register for Professional Training</h1>
+            <p>Start your journey to mastering computer packages and IT skills for career advancement</p>
+        </div>
+    </header>
+
+    <!-- Registration Steps -->
+    <section class="registration-steps">
+        <div class="container">
+            <div class="steps-container">
+                <div class="step active" data-step="1">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Select Program</h3>
+                        <p>Choose your training package</p>
+                    </div>
+                </div>
+
+                <div class="step" data-step="2">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Personal Details</h3>
+                        <p>Provide your information</p>
+                    </div>
+                </div>
+
+                <div class="step" data-step="3">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Career & Goals</h3>
+                        <p>Tell us about your objectives</p>
+                    </div>
+                </div>
+
+                <div class="step" data-step="4">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Payment Plan</h3>
+                        <p>Choose payment option</p>
+                    </div>
+                </div>
+
+                <div class="step" data-step="5">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Review & Submit</h3>
+                        <p>Finalize registration</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="registration-form-section">
+        <div class="container">
+            <form id="registrationForm" class="registration-form">
+                <!-- Step 1: Program Selection -->
+                <div class="form-step active" id="step1">
+                    <h2>Step 1: Select Training Program & Schedule</h2>
+
+                    <div class="program-selection">
+                        <h3>Choose Your Training Package</h3>
+                        <div class="program-options">
+                            <div class="program-option">
+                                <input type="radio" id="program-office" name="program" value="office" required>
+                                <label for="program-office">
+                                    <div class="option-content">
+                                        <h4>Microsoft Office Mastery</h4>
+                                        <p>6 Weeks | $249 | MOS Certification Prep</p>
+                                        <p>Complete training in Word, Excel, PowerPoint, Outlook</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="program-option">
+                                <input type="radio" id="program-video" name="program" value="video">
+                                <label for="program-video">
+                                    <div class="option-content">
+                                        <h4>Professional Video Editing</h4>
+                                        <p>8 Weeks | $349 | Adobe Certified</p>
+                                        <p>Premiere Pro, After Effects, color grading, motion graphics</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="program-option">
+                                <input type="radio" id="program-security" name="program" value="security">
+                                <label for="program-security">
+                                    <div class="option-content">
+                                        <h4>Cybersecurity Fundamentals</h4>
+                                        <p>10 Weeks | $399 | Security+ Prep</p>
+                                        <p>Network security, threat analysis, security tools</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="program-option">
+                                <input type="radio" id="program-hacking" name="program" value="hacking">
+                                <label for="program-hacking">
+                                    <div class="option-content">
+                                        <h4>Ethical Hacking & Pentesting</h4>
+                                        <p>12 Weeks | $499 | CEH Preparation</p>
+                                        <p>Penetration testing, vulnerability assessment, security labs</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="program-option">
+                                <input type="radio" id="program-graphic" name="program" value="graphic">
+                                <label for="program-graphic">
+                                    <div class="option-content">
+                                        <h4>Graphic Design Packages</h4>
+                                        <p>10 Weeks | $299 | Adobe Certified</p>
+                                        <p>Photoshop, Illustrator, InDesign for professional design</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="program-option">
+                                <input type="radio" id="program-trial" name="program" value="trial">
+                                <label for="program-trial">
+                                    <div class="option-content">
+                                        <h4>Free Skills Assessment</h4>
+                                        <p>2 Hours | FREE | Career Guidance</p>
+                                        <p>Identify your skill level and receive personalized training plan</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="schedule-selection">
+                        <h3>Choose Your Preferred Schedule</h3>
+                        <div class="schedule-options">
+                            <div class="schedule-option">
+                                <input type="radio" id="schedule-weekday-am" name="schedule" value="weekday-am" required>
+                                <label for="schedule-weekday-am">
+                                    <div class="option-content">
+                                        <h4>Weekday Afternoons</h4>
+                                        <p>Mon-Fri: 1:00 PM - 4:00 PM</p>
+                                        <p class="availability available">Available</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="schedule-option">
+                                <input type="radio" id="schedule-weekday-eve" name="schedule" value="weekday-eve">
+                                <label for="schedule-weekday-eve">
+                                    <div class="option-content">
+                                        <h4>Weekday Evenings</h4>
+                                        <p>Mon-Thu: 6:00 PM - 9:00 PM</p>
+                                        <p class="availability limited">Limited Seats</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="schedule-option">
+                                <input type="radio" id="schedule-weekend-am" name="schedule" value="weekend-am">
+                                <label for="schedule-weekend-am">
+                                    <div class="option-content">
+                                        <h4>Weekend Mornings</h4>
+                                        <p>Saturday: 9:00 AM - 12:00 PM</p>
+                                        <p class="availability available">Available</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="schedule-option">
+                                <input type="radio" id="schedule-weekend-full" name="schedule" value="weekend-full">
+                                <label for="schedule-weekend-full">
+                                    <div class="option-content">
+                                        <h4>Weekend Intensive</h4>
+                                        <p>Saturday: 10:00 AM - 4:00 PM</p>
+                                        <p class="availability available">Available</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="schedule-option">
+                                <input type="radio" id="schedule-online" name="schedule" value="online">
+                                <label for="schedule-online">
+                                    <div class="option-content">
+                                        <h4>Online Self-Paced</h4>
+                                        <p>Flexible 24/7 access</p>
+                                        <p class="availability available">Available</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-navigation">
+                        <button type="button" class="btn btn-secondary" disabled>Previous</button>
+                        <button type="button" class="btn btn-primary next-step" data-next="2">Next: Personal Details</button>
+                    </div>
+                </div>
+
+                <!-- Step 2: Personal Details -->
+                <div class="form-step" id="step2">
+                    <h2>Step 2: Personal Information</h2>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required placeholder="Enter your first name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required placeholder="Enter your last name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="age">Age *</label>
+                            <input type="number" id="age" name="age" min="18" max="65" required placeholder="18+">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="education">Highest Education Level *</label>
+                            <select id="education" name="education" required>
+                                <option value="">Select Education Level</option>
+                                <option value="highschool">High School Diploma</option>
+                                <option value="college">College/University</option>
+                                <option value="bachelors">Bachelor's Degree</option>
+                                <option value="masters">Master's Degree</option>
+                                <option value="phd">PhD/Doctorate</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="Enter your email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="address">Full Address</label>
+                            <input type="text" id="address" name="address" placeholder="Street address, City, State, ZIP">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="emergencyName">Emergency Contact Name</label>
+                            <input type="text" id="emergencyName" name="emergencyName" placeholder="Full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="emergencyPhone">Emergency Contact Phone</label>
+                            <input type="tel" id="emergencyPhone" name="emergencyPhone" placeholder="Phone number">
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="identification">Government ID Number (for certification)</label>
+                            <input type="text" id="identification" name="identification" placeholder="National ID/Passport">
+                            <small>Required for official certification registration</small>
+                        </div>
+                    </div>
+
+                    <div class="form-navigation">
+                        <button type="button" class="btn btn-secondary prev-step" data-prev="1">Previous</button>
+                        <button type="button" class="btn btn-primary next-step" data-next="3">Next: Career & Goals</button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Career & Goals -->
+                <div class="form-step" id="step3">
+                    <h2>Step 3: Career Objectives & Experience</h2>
+
+                    <div class="form-grid">
+                        <div class="form-group full-width">
+                            <label for="currentRole">Current Job Role/Position</label>
+                            <input type="text" id="currentRole" name="currentRole" placeholder="e.g., Office Administrator, Student, Unemployed">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="employmentStatus">Employment Status *</label>
+                            <select id="employmentStatus" name="employmentStatus" required>
+                                <option value="">Select Status</option>
+                                <option value="employed">Employed</option>
+                                <option value="self-employed">Self-Employed</option>
+                                <option value="unemployed">Unemployed</option>
+                                <option value="student">Student</option>
+                                <option value="retired">Retired</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="experienceLevel">Computer Experience Level *</label>
+                            <select id="experienceLevel" name="experienceLevel" required>
+                                <option value="">Select Level</option>
+                                <option value="beginner">Beginner (Basic computer use)</option>
+                                <option value="intermediate">Intermediate (Basic Office, email)</option>
+                                <option value="advanced">Advanced (Multiple software packages)</option>
+                                <option value="expert">Expert (Professional software user)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="softwareExperience">Software Packages Experience</label>
+                            <textarea id="softwareExperience" name="softwareExperience" rows="3"
+                                placeholder="List any software packages you're familiar with (e.g., Microsoft Office, Adobe, QuickBooks, etc.)"></textarea>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="trainingGoals">Training Goals & Objectives *</label>
+                            <textarea id="trainingGoals" name="trainingGoals" rows="3" required
+                                placeholder="What do you hope to achieve with this training? (Career advancement, job change, skill improvement, certification, etc.)"></textarea>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="careerAspirations">Career Aspirations</label>
+                            <textarea id="careerAspirations" name="careerAspirations" rows="3"
+                                placeholder="Describe your short-term and long-term career goals"></textarea>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="specialRequirements">Special Requirements/Accommodations</label>
+                            <textarea id="specialRequirements" name="specialRequirements" rows="3"
+                                placeholder="Any disabilities, learning needs, or special accommodations required?"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-navigation">
+                        <button type="button" class="btn btn-secondary prev-step" data-prev="2">Previous</button>
+                        <button type="button" class="btn btn-primary next-step" data-next="4">Next: Payment Plan</button>
+                    </div>
+                </div>
+
+                <!-- Step 4: Payment Plan -->
+                <div class="form-step" id="step4">
+                    <h2>Step 4: Payment Plan & Method</h2>
+
+                    <div class="payment-plan-section">
+                        <div class="payment-options">
+                            <h3>Choose Payment Plan</h3>
+                            <div class="plan-options">
+                                <div class="plan-option">
+                                    <input type="radio" id="pay-full" name="paymentPlan" value="full" required>
+                                    <label for="pay-full">
+                                        <div class="option-content">
+                                            <h4>Pay in Full</h4>
+                                            <p class="price">Save 5%</p>
+                                            <p>One-time payment with 5% discount</p>
+                                            <div class="plan-benefits">
+                                                <span><i class="fas fa-check-circle"></i> Best Value</span>
+                                                <span><i class="fas fa-check-circle"></i> Immediate Access</span>
+                                                <span><i class="fas fa-check-circle"></i> Free Materials</span>
+                                            </div>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="plan-option">
+                                    <input type="radio" id="pay-installment" name="paymentPlan" value="installment">
+                                    <label for="pay-installment">
+                                        <div class="option-content">
+                                            <h4>Installment Plan</h4>
+                                            <p class="price">3 Monthly Payments</p>
+                                            <p>Spread payments over 3 months</p>
+                                            <div class="plan-benefits">
+                                                <span><i class="fas fa-check-circle"></i> Flexible Payments</span>
+                                                <span><i class="fas fa-check-circle"></i> No Interest</span>
+                                                <span><i class="fas fa-check-circle"></i> Auto-Debit Available</span>
+                                            </div>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="plan-option">
+                                    <input type="radio" id="corporate-billing" name="paymentPlan" value="corporate">
+                                    <label for="corporate-billing">
+                                        <div class="option-content">
+                                            <h4>Corporate Billing</h4>
+                                            <p class="price">Invoice Company</p>
+                                            <p>Direct billing to your employer</p>
+                                            <div class="plan-benefits">
+                                                <span><i class="fas fa-check-circle"></i> Tax Deductible</span>
+                                                <span><i class="fas fa-check-circle"></i> Group Rates</span>
+                                                <span><i class="fas fa-check-circle"></i> Custom Reporting</span>
+                                            </div>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="plan-option">
+                                    <input type="radio" id="scholarship" name="paymentPlan" value="scholarship">
+                                    <label for="scholarship">
+                                        <div class="option-content">
+                                            <h4>Financial Aid</h4>
+                                            <p class="price">Scholarship Available</p>
+                                            <p>Need-based financial assistance</p>
+                                            <div class="plan-benefits">
+                                                <span><i class="fas fa-check-circle"></i> Application Required</span>
+                                                <span><i class="fas fa-check-circle"></i> Income-Based</span>
+                                                <span><i class="fas fa-check-circle"></i> Limited Availability</span>
+                                            </div>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="payment-methods-section">
+                            <h3>Select Payment Method</h3>
+                            <div class="payment-methods">
+                                <div class="payment-method">
+                                    <input type="radio" id="method-credit" name="paymentMethod" value="credit" required>
+                                    <label for="method-credit">
+                                        <div class="method-content">
+                                            <div class="method-icon">
+                                                <i class="fas fa-credit-card"></i>
+                                            </div>
+                                            <div class="method-info">
+                                                <h4>Credit/Debit Card</h4>
+                                                <p>Visa, Mastercard, American Express</p>
+                                                <div class="card-icons">
+                                                    <i class="fab fa-cc-visa"></i>
+                                                    <i class="fab fa-cc-mastercard"></i>
+                                                    <i class="fab fa-cc-amex"></i>
+                                                    <i class="fab fa-cc-discover"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="payment-method">
+                                    <input type="radio" id="method-paypal" name="paymentMethod" value="paypal">
+                                    <label for="method-paypal">
+                                        <div class="method-content">
+                                            <div class="method-icon">
+                                                <i class="fab fa-paypal"></i>
+                                            </div>
+                                            <div class="method-info">
+                                                <h4>PayPal</h4>
+                                                <p>Secure online payment</p>
+                                                <small>Includes buyer protection</small>
+                                            </div>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="payment-method">
+                                    <input type="radio" id="method-mobile" name="paymentMethod" value="mobile">
+                                    <label for="method-mobile">
+                                        <div class="method-content">
+                                            <div class="method-icon">
+                                                <i class="fas fa-mobile-alt"></i>
+                                            </div>
+                                            <div class="method-info">
+                                                <h4>Mobile Money</h4>
+                                                <p>M-Pesa, Airtel Money, T-Kash</p>
+                                                <small>Available in select regions</small>
+                                            </div>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="payment-method">
+                                    <input type="radio" id="method-bank" name="paymentMethod" value="bank">
+                                    <label for="method-bank">
+                                        <div class="method-content">
+                                            <div class="method-icon">
+                                                <i class="fas fa-university"></i>
+                                            </div>
+                                            <div class="method-info">
+                                                <h4>Bank Transfer</h4>
+                                                <p>Direct bank deposit</p>
+                                                <small>Includes payment instructions</small>
+                                            </div>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="payment-method">
+                                    <input type="radio" id="method-cash" name="paymentMethod" value="cash">
+                                    <label for="method-cash">
+                                        <div class="method-content">
+                                            <div class="method-icon">
+                                                <i class="fas fa-money-bill-wave"></i>
+                                            </div>
+                                            <div class="method-info">
+                                                <h4>Cash Payment</h4>
+                                                <p>Pay at our office location</p>
+                                                <small>Receipt provided immediately</small>
+                                            </div>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="payment-instructions">
+                                <h4>Payment Instructions:</h4>
+                                <ul>
+                                    <li>For installment plans, first payment is due before training starts</li>
+                                    <li>Corporate billing requires authorized signature from company</li>
+                                    <li>Financial aid applicants must submit supporting documents</li>
+                                    <li>Mobile money payments will receive instant confirmation</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-navigation">
+                        <button type="button" class="btn btn-secondary prev-step" data-prev="3">Previous</button>
+                        <button type="button" class="btn btn-primary next-step" data-next="5">Next: Review & Submit</button>
+                    </div>
+                </div>
+
+                <!-- Step 5: Review & Submit -->
+                <div class="form-step" id="step5">
+                    <h2>Step 5: Review & Submit Registration</h2>
+
+                    <div class="review-summary">
+                        <div class="summary-section">
+                            <h3>Training Program & Schedule</h3>
+                            <div id="reviewProgram" class="review-item">
+                                <!-- Dynamically filled -->
+                            </div>
+                            <div id="reviewSchedule" class="review-item">
+                                <!-- Dynamically filled -->
+                            </div>
+                        </div>
+
+                        <div class="summary-section">
+                            <h3>Personal Information</h3>
+                            <div id="reviewPersonal" class="review-item">
+                                <!-- Dynamically filled -->
+                            </div>
+                        </div>
+
+                        <div class="summary-section">
+                            <h3>Career Objectives</h3>
+                            <div id="reviewCareer" class="review-item">
+                                <!-- Dynamically filled -->
+                            </div>
+                        </div>
+
+                        <div class="summary-section">
+                            <h3>Payment Details</h3>
+                            <div id="reviewPayment" class="review-item">
+                                <!-- Dynamically filled -->
+                            </div>
+                        </div>
+
+                        <div class="summary-section">
+                            <h3>Terms & Conditions</h3>
+                            <div class="terms-agreement">
+                                <div class="form-group checkbox">
+                                    <input type="checkbox" id="terms" name="terms" required>
+                                    <label for="terms">
+                                        I agree to the <a href="terms.html" target="_blank">Terms of Service</a> and <a
+                                            href="privacy.html" target="_blank">Privacy Policy</a> *
+                                    </label>
+                                </div>
+
+                                <div class="form-group checkbox">
+                                    <input type="checkbox" id="paymentTerms" name="paymentTerms" required>
+                                    <label for="paymentTerms">
+                                        I understand and agree to the payment terms and conditions *
+                                    </label>
+                                </div>
+
+                                <div class="form-group checkbox">
+                                    <input type="checkbox" id="certificationAgreement" name="certificationAgreement">
+                                    <label for="certificationAgreement">
+                                        I understand certification exams may have additional fees and requirements
+                                    </label>
+                                </div>
+
+                                <div class="form-group checkbox">
+                                    <input type="checkbox" id="communications" name="communications" checked>
+                                    <label for="communications">
+                                        I wish to receive training updates, career opportunities, and resources via email
+                                    </label>
+                                </div>
+
+                                <div class="form-group checkbox">
+                                    <input type="checkbox" id="refundPolicy" name="refundPolicy">
+                                    <label for="refundPolicy">
+                                        I acknowledge the refund policy: 90% refund before start date, 50% within first week
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-navigation">
+                        <button type="button" class="btn btn-secondary prev-step" data-prev="4">Previous</button>
+                        <button type="submit" class="btn btn-success">
+                            <i class="fas fa-check-circle"></i> Complete Registration
+                        </button>
+                    </div>
+                </div>
+            </form>
+
+            <div id="successMessage" class="success-message" style="display: none;">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h2>Registration Successful!</h2>
+                <p>Thank you for registering with MindSpark Hub. We've sent a confirmation email with your training details.</p>
+                <p>Our training coordinator will contact you within 24 hours to schedule your orientation session.</p>
+                <div class="success-actions">
+                    <a href="index.html" class="btn btn-primary">Return to Home</a>
+                    <a href="schedule.html" class="btn btn-outline">View Training Schedule</a>
+                    <a href="resources.html" class="btn btn-outline">Access Learning Resources</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Benefits -->
+    <section class="registration-benefits">
+        <div class="container">
+            <h2 class="section-title">Training <span class="highlight">Benefits</span></h2>
+
+            <div class="benefits-grid">
+                <div class="benefit">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Industry Certifications</h3>
+                    <p>Prepare for Microsoft MOS, Adobe Certified, CEH, and Security+ certifications</p>
+                </div>
+
+                <div class="benefit">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>Career Support</h3>
+                    <p>Resume building, interview prep, and job placement assistance</p>
+                </div>
+
+                <div class="benefit">
+                    <i class="fas fa-laptop"></i>
+                    <h3>Practical Projects</h3>
+                    <p>Hands-on projects for real workplace scenarios</p>
+                </div>
+
+                <div class="benefit">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Career Advancement</h3>
+                    <p>Skills that lead to promotions and salary increases</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Corporate Training CTA -->
+    <section class="corporate-training-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Need Corporate Training for Your Team?</h2>
+                <p>We offer customized training solutions for businesses and organizations.</p>
+                <div class="corporate-benefits">
+                    <span><i class="fas fa-users"></i> Group Discounts</span>
+                    <span><i class="fas fa-cogs"></i> Custom Curriculum</span>
+                    <span><i class="fas fa-home"></i> On-site Training</span>
+                    <span><i class="fas fa-chart-bar"></i> ROI Reporting</span>
+                </div>
+                <a href="contact.html" class="btn btn-primary">Request Corporate Training</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-desktop"></i>
+                        <span>MindSpark HUB</span>
+                    </div>
+                    <p>Comprehensive IT training in computer packages, multimedia, and cybersecurity for career advancement.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Training Programs</h3>
+                    <ul>
+                        <li><a href="programs.html#office-suite">Office Packages</a></li>
+                        <li><a href="programs.html#video-editing">Video Editing</a></li>
+                        <li><a href="programs.html#cybersecurity">Cybersecurity</a></li>
+                        <li><a href="programs.html#ethical-hacking">Ethical Hacking</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="resources.html#faq">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="resources.html">Learning Resources</a></li>
+                        <li><a href="certifications.html">Certification Info</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Tech Center, Digital City</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> training@mindsparkhub.edu</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8AM-8PM, Sat: 9AM-5PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 MindSpark Hub. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a
+                        href="terms.html">Terms of Service</a></p>
+                <p>University of Eldoret - COMP 316 Web Design Project</p>
+                <div class="payment-badges">
+                    <span><i class="fas fa-credit-card"></i> Secure Payment</span>
+                    <span><i class="fas fa-lock"></i> Data Protected</span>
+                    <span><i class="fas fa-shield-alt"></i> SSL Secured</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

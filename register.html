@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - MindSpark Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Slab:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">MindSpark</span>
+                    <span class="logo-subtitle">HUB</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="programs.html" class="nav-link"><i class="fas fa-laptop-code"></i> Programs</a></li>
+                <li><a href="schedule.html" class="nav-link"><i class="fas fa-calendar-alt"></i> Schedule</a></li>
+                <li><a href="resources.html" class="nav-link"><i class="fas fa-book-open"></i> Resources</a></li>
+                <li><a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+
+            <a href="register.html" class="cta-button active">Register Now</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Register for Programs</h1>
+            <p>Join our STEM education community and ignite your child's potential</p>
+        </div>
+    </header>
+
+    <!-- Registration Steps -->
+    <section class="registration-steps">
+        <div class="container">
+            <div class="steps-container">
+                <div class="step active" data-step="1">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Select Program</h3>
+                        <p>Choose your course</p>
+                    </div>
+                </div>
+
+                <div class="step" data-step="2">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Student Details</h3>
+                        <p>Provide student information</p>
+                    </div>
+                </div>
+
+                <div class="step" data-step="3">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Parent/Guardian</h3>
+                        <p>Contact information</p>
+                    </div>
+                </div>
+
+                <div class="step" data-step="4">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Review & Submit</h3>
+                        <p>Finalize registration</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="registration-form-section">
+        <div class="container">
+            <form id="registrationForm" class="registration-form">
+                <!-- Step 1: Program Selection -->
+                <div class="form-step active" id="step1">
+                    <h2>Step 1: Select Program & Schedule</h2>
+
+                    <div class="program-selection">
+                        <h3>Choose a Program</h3>
+                        <div class="program-options">
+                            <div class="program-option">
+                                <input type="radio" id="program-web" name="program" value="web" required>
+                                <label for="program-web">
+                                    <div class="option-content">
+                                        <h4>Web Development</h4>
+                                        <p>Ages 13-18 | 8 Weeks | $299</p>
+                                        <p>Learn HTML, CSS, JavaScript to build websites</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="program-option">
+                                <input type="radio" id="program-robotics" name="program" value="robotics">
+                                <label for="program-robotics">
+                                    <div class="option-content">
+                                        <h4>Robotics & AI</h4>
+                                        <p>Ages 10-18 | 10 Weeks | $349</p>
+                                        <p>Build and program robots with AI capabilities</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="program-option">
+                                <input type="radio" id="program-game" name="program" value="game">
+                                <label for="program-game">
+                                    <div class="option-content">
+                                        <h4>Game Development</h4>
+                                        <p>Ages 10-16 | 6 Weeks | $249</p>
+                                        <p>Create games with Scratch, Python, or Unity</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="program-option">
+                                <input type="radio" id="program-app" name="program" value="app">
+                                <label for="program-app">
+                                    <div class="option-content">
+                                        <h4>App Development</h4>
+                                        <p>Ages 14-18 | 8 Weeks | $299</p>
+                                        <p>Design and build mobile applications</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="program-option">
+                                <input type="radio" id="program-trial" name="program" value="trial">
+                                <label for="program-trial">
+                                    <div class="option-content">
+                                        <h4>Free Trial Class</h4>
+                                        <p>Ages 10-18 | 2 Hours | FREE</p>
+                                        <p>Experience our teaching style before committing</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="schedule-selection">
+                        <h3>Choose Schedule</h3>
+                        <div class="schedule-options">
+                            <div class="schedule-option">
+                                <input type="radio" id="schedule-monday" name="schedule" value="monday" required>
+                                <label for="schedule-monday">
+                                    <div class="option-content">
+                                        <h4>Monday 4-6PM</h4>
+                                        <p>Web Development</p>
+                                        <p class="availability available">Available</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="schedule-option">
+                                <input type="radio" id="schedule-wednesday" name="schedule" value="wednesday">
+                                <label for="schedule-wednesday">
+                                    <div class="option-content">
+                                        <h4>Wednesday 4-6PM</h4>
+                                        <p>Game Development (Python)</p>
+                                        <p class="availability available">Available</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="schedule-option">
+                                <input type="radio" id="schedule-thursday" name="schedule" value="thursday">
+                                <label for="schedule-thursday">
+                                    <div class="option-content">
+                                        <h4>Thursday 4-6PM</h4>
+                                        <p>Robotics (Beginner)</p>
+                                        <p class="availability limited">Limited Seats</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="schedule-option">
+                                <input type="radio" id="schedule-saturday-am" name="schedule" value="saturday-am">
+                                <label for="schedule-saturday-am">
+                                    <div class="option-content">
+                                        <h4>Saturday 9-11AM</h4>
+                                        <p>Game Development (Scratch)</p>
+                                        <p class="availability available">Available</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="schedule-option">
+                                <input type="radio" id="schedule-saturday-pm" name="schedule" value="saturday-pm">
+                                <label for="schedule-saturday-pm">
+                                    <div class="option-content">
+                                        <h4>Saturday 2-4PM</h4>
+                                        <p>Robotics (Advanced)</p>
+                                        <p class="availability available">Available</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-navigation">
+                        <button type="button" class="btn btn-secondary" disabled>Previous</button>
+                        <button type="button" class="btn btn-primary next-step" data-next="2">Next: Student
+                            Details</button>
+                    </div>
+                </div>
+
+                <!-- Step 2: Student Details -->
+                <div class="form-step" id="step2">
+                    <h2>Step 2: Student Information</h2>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="studentFirstName">Student First Name *</label>
+                            <input type="text" id="studentFirstName" name="studentFirstName" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="studentLastName">Student Last Name *</label>
+                            <input type="text" id="studentLastName" name="studentLastName" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="studentAge">Age *</label>
+                            <input type="number" id="studentAge" name="studentAge" min="10" max="18" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="studentGrade">level/Year in School *</label>
+                            <select id="studentGrade" name="studentGrade" required>
+                                <option value="">Select level</option>
+                                <option value="5">level 5</option>
+                                <option value="6">level 6</option>
+                                <option value="7">level 7</option>
+                                <option value="8">level 8</option>
+                                <option value="9">level 9</option>
+                                <option value="10">level 10</option>
+                                <option value="11">level 11</option>
+                                <option value="12">level 12</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="studentEmail">Student Email (if applicable)</label>
+                            <input type="email" id="studentEmail" name="studentEmail">
+                            <small>For students 13+, we'll create learning accounts</small>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="experience">Previous Experience with Technology</label>
+                            <textarea id="experience" name="experience" rows="3"
+                                placeholder="Describe any previous coding, robotics, or tech experience..."></textarea>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="learningGoals">Learning Goals & Interests</label>
+                            <textarea id="learningGoals" name="learningGoals" rows="3"
+                                placeholder="What does the student hope to achieve? Any specific interests?"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-navigation">
+                        <button type="button" class="btn btn-secondary prev-step" data-prev="1">Previous</button>
+                        <button type="button" class="btn btn-primary next-step" data-next="3">Next:
+                            Parent/Guardian</button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Parent/Guardian Details -->
+                <div class="form-step" id="step3">
+                    <h2>Step 3: Parent/Guardian Information</h2>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="parentFirstName">Parent First Name *</label>
+                            <input type="text" id="parentFirstName" name="parentFirstName" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="parentLastName">Parent Last Name *</label>
+                            <input type="text" id="parentLastName" name="parentLastName" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="parentEmail">Email Address *</label>
+                            <input type="email" id="parentEmail" name="parentEmail" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="parentPhone">Phone Number *</label>
+                            <input type="tel" id="parentPhone" name="parentPhone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="relationship">Relationship to Student *</label>
+                            <select id="relationship" name="relationship" required>
+                                <option value="">Select Relationship</option>
+                                <option value="parent">Parent</option>
+                                <option value="guardian">Guardian</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="address">Address</label>
+                            <input type="text" id="address" name="address" placeholder="Street Address">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="city">City</label>
+                            <input type="text" id="city" name="city">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="emergencyContact">Emergency Contact Name</label>
+                            <input type="text" id="emergencyContact" name="emergencyContact">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="emergencyPhone">Emergency Phone</label>
+                            <input type="tel" id="emergencyPhone" name="emergencyPhone">
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="additionalInfo">Additional Information</label>
+                            <textarea id="additionalInfo" name="additionalInfo" rows="3"
+                                placeholder="Any medical conditions, allergies, or special requirements we should know about?"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-navigation">
+                        <button type="button" class="btn btn-secondary prev-step" data-prev="2">Previous</button>
+                        <button type="button" class="btn btn-primary next-step" data-next="4">Next: Review &
+                            Submit</button>
+                    </div>
+                </div>
+
+                <!-- Step 4: Review & Submit -->
+                <div class="form-step" id="step4">
+                    <h2>Step 4: Review & Submit Registration</h2>
+
+                    <div class="review-summary">
+                        <div class="summary-section">
+                            <h3>Program & Schedule</h3>
+                            <div id="reviewProgram" class="review-item">
+                                <!-- Dynamically filled -->
+                            </div>
+                            <div id="reviewSchedule" class="review-item">
+                                <!-- Dynamically filled -->
+                            </div>
+                        </div>
+
+                        <div class="summary-section">
+                            <h3>Student Information</h3>
+                            <div id="reviewStudent" class="review-item">
+                                <!-- Dynamically filled -->
+                            </div>
+                        </div>
+
+                        <div class="summary-section">
+                            <h3>Parent/Guardian Information</h3>
+                            <div id="reviewParent" class="review-item">
+                                <!-- Dynamically filled -->
+                            </div>
+                        </div>
+
+                        <div class="summary-section">
+                            <h3>Terms & Conditions</h3>
+                            <div class="terms-agreement">
+                                <div class="form-group checkbox">
+                                    <input type="checkbox" id="terms" name="terms" required>
+                                    <label for="terms">
+                                        I agree to the <a href="terms.html" target="_blank">Terms of Service</a> and <a
+                                            href="privacy.html" target="_blank">Privacy Policy</a> *
+                                    </label>
+                                </div>
+
+                                <div class="form-group checkbox">
+                                    <input type="checkbox" id="photoRelease" name="photoRelease">
+                                    <label for="photoRelease">
+                                        I grant permission for my child's photo/video to be used for educational and
+                                        promotional purposes
+                                    </label>
+                                </div>
+
+                                <div class="form-group checkbox">
+                                    <input type="checkbox" id="communications" name="communications" checked>
+                                    <label for="communications">
+                                        I wish to receive program updates and educational resources via email
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="summary-section">
+                            <h3>Payment Information</h3>
+                            <div class="payment-options">
+                                <div class="payment-option">
+                                    <input type="radio" id="pay-now" name="payment" value="now" required>
+                                    <label for="pay-now">
+                                        <strong>Pay Now</strong> - Secure online payment
+                                    </label>
+                                </div>
+
+                                <div class="payment-option">
+                                    <input type="radio" id="pay-later" name="payment" value="later">
+                                    <label for="pay-later">
+                                        <strong>Pay Later</strong> - Invoice will be emailed
+                                    </label>
+                                </div>
+
+                                <div class="payment-option">
+                                    <input type="radio" id="scholarship" name="payment" value="scholarship">
+                                    <label for="scholarship">
+                                        <strong>Scholarship Application</strong> - Will contact for details
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-navigation">
+                        <button type="button" class="btn btn-secondary prev-step" data-prev="3">Previous</button>
+                        <button type="submit" class="btn btn-success">
+                            <i class="fas fa-check-circle"></i> Submit Registration
+                        </button>
+                    </div>
+                </div>
+            </form>
+
+            <div id="successMessage" class="success-message" style="display: none;">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h2>Registration Successful!</h2>
+                <p>Thank you for registering with MindSpark Hub. We've sent a confirmation email with next steps.</p>
+                <p>Our admissions team will contact you within 24-48 hours.</p>
+                <div class="success-actions">
+                    <a href="index.html" class="btn btn-primary">Return to Home</a>
+                    <a href="schedule.html" class="btn btn-outline">View Schedule</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Benefits -->
+    <section class="registration-benefits">
+        <div class="container">
+            <h2 class="section-title">Registration <span class="highlight">Benefits</span></h2>
+
+            <div class="benefits-grid">
+                <div class="benefit">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Money-Back Guarantee</h3>
+                    <p>100% refund if not satisfied after first 2 classes</p>
+                </div>
+
+                <div class="benefit">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Certificate of Completion</h3>
+                    <p>Official certificate for portfolio and school records</p>
+                </div>
+
+                <div class="benefit">
+                    <i class="fas fa-project-diagram"></i>
+                    <h3>Project Portfolio</h3>
+                    <p>Build real projects to showcase skills</p>
+                </div>
+
+                <div class="benefit">
+                    <i class="fas fa-users"></i>
+                    <h3>Community Access</h3>
+                    <p>Join our student community and events</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-brain"></i>
+                        <span>MindSpark HUB</span>
+                    </div>
+                    <p>Empowering the next generation of innovators through hands-on STEM education.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="schedule.html">Class Schedule</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="resources.html">Learning Materials</a></li>
+                        <li><a href="resources.html#projects">Student Projects</a></li>
+                        <li><a href="resources.html#faq">FAQ</a></li>
+                        <li><a href="resources.html#blog">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Tech Street, Innovation City</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@mindsparkhub.edu</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM, Sat: 10AM-4PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 MindSpark Hub. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a
+                        href="terms.html">Terms of Service</a></p>
+                <p>University of Eldoret - COMP 316 Web Design Project</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Resources - MindSpark Hub Computer Training</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Slab:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-desktop"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">MindSpark</span>
+                    <span class="logo-subtitle">HUB</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="programs.html" class="nav-link"><i class="fas fa-laptop-code"></i> Programs</a></li>
+                <li><a href="schedule.html" class="nav-link"><i class="fas fa-calendar-alt"></i> Schedule</a></li>
+                <li><a href="resources.html" class="nav-link active"><i class="fas fa-book-open"></i> Resources</a></li>
+                <li><a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+
+            <a href="register.html" class="cta-button">Register Now</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Professional Learning Resources</h1>
+            <p>Free tutorials, project templates, and tools for mastering computer packages and IT skills</p>
+        </div>
+    </header>
+
+    <!-- Resource Categories -->
+    <section class="resource-categories">
+        <div class="container">
+            <div class="category-nav">
+                <a href="#tutorials" class="category-link active"><i class="fas fa-video"></i> Video Tutorials</a>
+                <a href="#projects" class="category-link"><i class="fas fa-project-diagram"></i> Project Templates</a>
+                <a href="#tools" class="category-link"><i class="fas fa-tools"></i> Software & Tools</a>
+                <a href="#certification" class="category-link"><i class="fas fa-certificate"></i> Certification Prep</a>
+                <a href="#faq" class="category-link"><i class="far fa-question-circle"></i> FAQ</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tutorials Section -->
+    <section class="tutorials-section" id="tutorials">
+        <div class="container">
+            <h2 class="section-title">Professional <span class="highlight">Video Tutorials</span></h2>
+            <p class="section-subtitle">Master computer packages at your own pace with our expert-led tutorials</p>
+
+            <div class="tutorial-grid">
+                <div class="tutorial-card">
+                    <div class="tutorial-header">
+                        <span class="difficulty beginner">Beginner</span>
+                        <span class="duration"><i class="far fa-clock"></i> 60 min</span>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3>Microsoft Excel Fundamentals</h3>
+                        <p>Learn essential Excel functions, formulas, and data organization techniques for workplace productivity.</p>
+                        <div class="tutorial-meta">
+                            <span><i class="fas fa-tag"></i> Office Packages</span>
+                            <span><i class="fas fa-user"></i> Dr. Sarah Johnson</span>
+                        </div>
+                    </div>
+                    <a href="https://youtube.com/watch?excel-basics" target="_blank" class="tutorial-link">
+                        <i class="fas fa-play-circle"></i> Watch Tutorial
+                    </a>
+                </div>
+
+                <div class="tutorial-card">
+                    <div class="tutorial-header">
+                        <span class="difficulty intermediate">Intermediate</span>
+                        <span class="duration"><i class="far fa-clock"></i> 90 min</span>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3>Adobe Premiere Pro Editing</h3>
+                        <p>Professional video editing techniques including timeline management, transitions, and color correction.</p>
+                        <div class="tutorial-meta">
+                            <span><i class="fas fa-tag"></i> Video Editing</span>
+                            <span><i class="fas fa-user"></i> Priya Sharma</span>
+                        </div>
+                    </div>
+                    <a href="https://youtube.com/watch?premiere-pro" target="_blank" class="tutorial-link">
+                        <i class="fas fa-play-circle"></i> Watch Tutorial
+                    </a>
+                </div>
+
+                <div class="tutorial-card">
+                    <div class="tutorial-header">
+                        <span class="difficulty intermediate">Intermediate</span>
+                        <span class="duration"><i class="far fa-clock"></i> 75 min</span>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3>Cybersecurity Basics</h3>
+                        <p>Essential security practices, password management, and threat identification for professionals.</p>
+                        <div class="tutorial-meta">
+                            <span><i class="fas fa-tag"></i> Cybersecurity</span>
+                            <span><i class="fas fa-user"></i> Security Team</span>
+                        </div>
+                    </div>
+                    <a href="https://youtube.com/watch?cybersecurity" target="_blank" class="tutorial-link">
+                        <i class="fas fa-play-circle"></i> Watch Tutorial
+                    </a>
+                </div>
+
+                <div class="tutorial-card">
+                    <div class="tutorial-header">
+                        <span class="difficulty advanced">Advanced</span>
+                        <span class="duration"><i class="far fa-clock"></i> 120 min</span>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3>Ethical Hacking Lab Setup</h3>
+                        <p>Configure your own penetration testing environment with Kali Linux and essential security tools.</p>
+                        <div class="tutorial-meta">
+                            <span><i class="fas fa-tag"></i> Ethical Hacking</span>
+                            <span><i class="fas fa-user"></i> Security Team</span>
+                        </div>
+                    </div>
+                    <a href="https://youtube.com/watch?ethical-hacking" target="_blank" class="tutorial-link">
+                        <i class="fas fa-play-circle"></i> Watch Tutorial
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Templates -->
+    <section class="project-ideas" id="projects">
+        <div class="container">
+            <h2 class="section-title">Professional <span class="highlight">Project Templates</span></h2>
+
+            <div class="project-showcase">
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-file-excel"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Financial Dashboard Template</h3>
+                        <p class="student-info">Business Analysis Project - Excel Mastery</p>
+                        <p>Complete financial reporting dashboard with automated calculations, charts, and data visualization.</p>
+                        <div class="tech-tags">
+                            <span>Excel</span>
+                            <span>PivotTables</span>
+                            <span>Charts</span>
+                        </div>
+                        <a href="#excel-template" class="project-link">Download Template</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Corporate Video Template</h3>
+                        <p class="student-info">Video Editing Project - Premiere Pro</p>
+                        <p>Professional corporate video template with title sequences, transitions, and lower thirds.</p>
+                        <div class="tech-tags">
+                            <span>Premiere Pro</span>
+                            <span>After Effects</span>
+                            <span>Motion Graphics</span>
+                        </div>
+                        <a href="#video-template" class="project-link">Download Template</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Security Audit Template</h3>
+                        <p class="student-info">Cybersecurity Project - Risk Assessment</p>
+                        <p>Comprehensive security audit checklist and reporting template for IT systems.</p>
+                        <div class="tech-tags">
+                            <span>Security</span>
+                            <span>Compliance</span>
+                            <span>Documentation</span>
+                        </div>
+                        <a href="#security-template" class="project-link">Download Template</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Software & Tools -->
+    <section class="tools-section" id="tools">
+        <div class="container">
+            <h2 class="section-title">Essential <span class="highlight">Software & Tools</span></h2>
+
+            <div class="tools-categories">
+                <div class="tool-category">
+                    <h3><i class="fas fa-file-alt"></i> Office & Productivity</h3>
+                    <ul class="tool-list">
+                        <li>
+                            <strong>Microsoft Office Suite</strong> - Professional office applications
+                            <a href="https://www.microsoft.com" target="_blank">Learn More</a>
+                        </li>
+                        <li>
+                            <strong>Google Workspace</strong> - Cloud-based productivity tools
+                            <a href="https://workspace.google.com" target="_blank">Sign Up</a>
+                        </li>
+                        <li>
+                            <strong>LibreOffice</strong> - Free open-source office suite
+                            <a href="https://libreoffice.org" target="_blank">Download</a>
+                        </li>
+                        <li>
+                            <strong>Microsoft Project</strong> - Project management software
+                            <a href="https://www.microsoft.com/project" target="_blank">Learn More</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="tool-category">
+                    <h3><i class="fas fa-film"></i> Multimedia & Design</h3>
+                    <ul class="tool-list">
+                        <li>
+                            <strong>Adobe Creative Cloud</strong> - Professional design suite
+                            <a href="https://adobe.com/creativecloud" target="_blank">Free Trial</a>
+                        </li>
+                        <li>
+                            <strong>DaVinci Resolve</strong> - Free professional video editing
+                            <a href="https://blackmagicdesign.com/davinciresolve" target="_blank">Download</a>
+                        </li>
+                        <li>
+                            <strong>GIMP</strong> - Free image editing software
+                            <a href="https://gimp.org" target="_blank">Download</a>
+                        </li>
+                        <li>
+                            <strong>Inkscape</strong> - Free vector graphics editor
+                            <a href="https://inkscape.org" target="_blank">Download</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="tool-category">
+                    <h3><i class="fas fa-shield-alt"></i> Security & Testing</h3>
+                    <ul class="tool-list">
+                        <li>
+                            <strong>Kali Linux</strong> - Penetration testing distribution
+                            <a href="https://kali.org" target="_blank">Download</a>
+                        </li>
+                        <li>
+                            <strong>VirtualBox</strong> - Virtualization for security labs
+                            <a href="https://virtualbox.org" target="_blank">Download</a>
+                        </li>
+                        <li>
+                            <strong>Wireshark</strong> - Network protocol analyzer
+                            <a href="https://wireshark.org" target="_blank">Download</a>
+                        </li>
+                        <li>
+                            <strong>Metasploit</strong> - Penetration testing framework
+                            <a href="https://metasploit.com" target="_blank">Learn More</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certification Preparation -->
+    <section class="certification-prep" id="certification">
+        <div class="container">
+            <h2 class="section-title">Certification <span class="highlight">Preparation</span></h2>
+            
+            <div class="certification-grid">
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fab fa-microsoft"></i>
+                    </div>
+                    <h3>MOS Certification</h3>
+                    <p>Microsoft Office Specialist certification preparation materials and practice tests.</p>
+                    <ul class="cert-resources">
+                        <li><a href="#mos-study">Study Guides</a></li>
+                        <li><a href="#mos-practice">Practice Exams</a></li>
+                        <li><a href="#mos-tips">Exam Tips</a></li>
+                    </ul>
+                </div>
+                
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Security+</h3>
+                    <p>CompTIA Security+ certification resources for cybersecurity professionals.</p>
+                    <ul class="cert-resources">
+                        <li><a href="#security-study">Study Materials</a></li>
+                        <li><a href="#security-labs">Practice Labs</a></li>
+                        <li><a href="#security-exams">Sample Questions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-user-secret"></i>
+                    </div>
+                    <h3>CEH Preparation</h3>
+                    <p>Certified Ethical Hacker exam preparation with practical exercises.</p>
+                    <ul class="cert-resources">
+                        <li><a href="#ceh-labs">Hands-on Labs</a></li>
+                        <li><a href="#ceh-notes">Study Notes</a></li>
+                        <li><a href="#ceh-videos">Video Tutorials</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <h2 class="section-title">Professional Training <span class="highlight">FAQ</span></h2>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What computer skills should I start with?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Begin with Microsoft Office Suite (Word, Excel, PowerPoint) as these are fundamental for most office jobs. Once comfortable, progress to specialized areas like video editing, graphic design, or cybersecurity based on your career goals.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How long does it take to become proficient?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Basic proficiency in office packages can be achieved in 4-6 weeks with regular practice. Advanced skills in specialized areas like video editing or cybersecurity typically require 8-12 weeks of focused training.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Are certifications worth pursuing?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, certifications like Microsoft MOS, CompTIA Security+, and CEH are highly valued by employers and can significantly enhance your job prospects and earning potential.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What equipment do I need for cybersecurity training?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You need a computer with at least 8GB RAM, 100GB free storage, and virtualization capabilities. We recommend using VirtualBox or VMware for creating isolated lab environments for security practice.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Can I get job placement assistance?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we offer career counseling, resume building workshops, and job placement assistance for students who complete our certification programs. Our corporate partnerships help connect qualified graduates with employers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Resources -->
+    <section class="career-resources">
+        <div class="container">
+            <h2 class="section-title">Career <span class="highlight">Development Resources</span></h2>
+            <div class="career-grid">
+                <div class="career-card">
+                    <h3><i class="fas fa-file-alt"></i> Resume Templates</h3>
+                    <p>Professional resume templates optimized for IT and computer-related positions.</p>
+                    <a href="#resume-templates" class="btn btn-outline">Download Templates</a>
+                </div>
+                <div class="career-card">
+                    <h3><i class="fas fa-briefcase"></i> Job Search Guide</h3>
+                    <p>Strategies for finding IT positions, networking tips, and interview preparation.</p>
+                    <a href="#job-guide" class="btn btn-outline">Read Guide</a>
+                </div>
+                <div class="career-card">
+                    <h3><i class="fas fa-chart-line"></i> Salary Guides</h3>
+                    <p>Industry salary data for different IT roles and certification impact on earnings.</p>
+                    <a href="#salary-guide" class="btn btn-outline">View Data</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-desktop"></i>
+                        <span>MindSpark HUB</span>
+                    </div>
+                    <p>Comprehensive IT training in computer packages, multimedia, and cybersecurity for career advancement.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Learning Resources</h3>
+                    <ul>
+                        <li><a href="#tutorials">Video Tutorials</a></li>
+                        <li><a href="#projects">Project Templates</a></li>
+                        <li><a href="#tools">Software Tools</a></li>
+                        <li><a href="#certification">Certification Prep</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Certifications</h3>
+                    <ul>
+                        <li><a href="#mos">Microsoft MOS</a></li>
+                        <li><a href="#security-plus">Security+</a></li>
+                        <li><a href="#ceh">CEH Preparation</a></li>
+                        <li><a href="#adobe">Adobe Certified</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Tech Center, Digital City</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> training@mindsparkhub.edu</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8AM-8PM, Sat: 9AM-5PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 MindSpark Hub. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a
+                        href="terms.html">Terms of Service</a></p>
+                <p>University of Eldoret - COMP 316 Web Design Project</p>
+                <div class="resource-badges">
+                    <span><i class="fas fa-graduation-cap"></i> Educational Resources</span>
+                    <span><i class="fas fa-certificate"></i> Certification Materials</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
